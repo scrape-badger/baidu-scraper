@@ -1,0 +1,45 @@
+{
+  "query": "咖啡",
+  "suggestions": [
+    {
+      "query": "咖啡的功效与作用",
+      "type": "sug"
+    },
+    {
+      "query": "咖啡遇上香草",
+      "type": "sug"
+    },
+    {
+      "query": "咖啡店老板娘跟帅小伙完整版",
+      "type": "sug"
+    },
+    {
+      "query": "咖啡英文",
+      "type": "sug"
+    },
+    {
+      "query": "咖啡图片",
+      "type": "sug"
+    },
+    {
+      "query": "咖啡品牌",
+      "type": "sug"
+    },
+    {
+      "query": "咖啡机",
+      "type": "sug"
+    },
+    {
+      "query": "咖啡的好处和坏处",
+      "type": "sug"
+    },
+    {
+      "query": "咖啡豆品牌排行榜",
+      "type": "sug"
+    },
+    {
+      "query": "咖啡有哪些品牌",
+      "type": "sug"
+    }
+  ]
+}
