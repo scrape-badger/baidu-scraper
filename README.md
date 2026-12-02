@@ -302,28 +302,28 @@ A real response from `GET /v1/baidu/search`, trimmed to the first items of each 
   "results": [
     {
       "position": 1,
-      "title": "电不是新能源,电动汽车为什么叫新能源汽车?很多人一直理解错了",
-      "url": "https://baijiahao.baidu.com/s?id=1882801851980274847&wfr=spider&for=pc",
-      "baidu_url": "http://www.baidu.com/link?url=4NLLX2ItCCLAI9VGyJDxnY4yZEWTd_SLwXSY1VUUXfLPAisQ2rOK5UcMyAe99sIQxszTcedyevkpvkGPnOvlBjKelTGnaiqTu7epryO1pA_",
+      "title": "【新能源汽车】电动汽车_混合动力汽车_新能源汽车报价_汽车之家",
+      "url": "https://ev.m.autohome.com.cn/",
+      "baidu_url": "http://www.baidu.com/link?url=qfJCbvhgXo8ISQwH1n36DMb4IXRgkbbWLGbpKa7J8qbjW_7b0YG_PvZwxo0lNNBt",
       "display_url": null,
-      "snippet": "新能源汽车是指采用新型动力系统，完全或主要依靠新型能源驱动的汽车，本规划所指新能源汽车主要包括纯电动汽车、插电式混合动力汽车及燃料电池汽车。这里说得很清楚了，新能源汽车里的“新能源”，不是在说电是新能源，而是指的是汽车上的动力系统用了新的系统，来代替了内燃机烧油的技术路线。简单地说，燃油车是内...",
-      "source": "石头说车事",
-      "date": "7天前",
-      "date_at": "2026-11-25",
-      "thumbnail": "https://t7.baidu.com/it/u=3777191821,21465087&fm=3035&app=3035&size=re3,2&q=75&n=0&g=4n&f=JPEG&fmt=auto&maxorilen2heic=2000000?s=C792EB2F88FA3F8E78A139A20100A0E3",
+      "snippet": "汽车之家,新能源汽车,提供最新新能源汽车报价,新能源汽车图片,以及包括电动汽车,混合动力...",
+      "source": "汽车之家",
+      "date": null,
+      "date_at": null,
+      "thumbnail": "https://t7.baidu.com/it/u=3627188319,2668092687&fm=217&app=126&size=re3,2&q=75&n=0&g=3n&f=PNG&fmt=auto&maxorilen2heic=2000000?s=DFE4A80D5E1B12CE682825A60300C0A6",
       "tpl": "www_index"
     },
     {
       "position": 2,
       "title": "新能源汽车“越做越大”，如何提能效、降能耗？",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwMDgxMjEwMQ==&mid=2651219138&idx=1&sn=fa357a3237a8d39ba594ba694309fb83&chksm=80a3235bd4fd1b3d1ed8b63eb7d026edabdc4861893fd8003341e1425127127950c838867419&scene=27",
-      "baidu_url": "http://www.baidu.com/link?url=4NLLX2ItCCLAI9VGyJDxnSb0HIk2ImWIjh8cDnC1RMlULsMd4U0jhL0YMLnfbvGC58egC7jrl2nq2xae97FbTAS7XydPL30KDyIhhQTx_eU5pZqcDQcuz5Mi9OBCGkhOFtk8P8qAW0IjX-yaSgYu82-blMx5W7rQLOUJ1eTaHHPjtWZ8uJJDrWohpCrsLz…",
+      "baidu_url": "http://www.baidu.com/link?url=rBru6BqYq4y2IjA2bQEIveNhxDM-rf7qawHXLJjC9T_t2Eu_0uUTBl2LVszv866cVfnYWZrZuFy5ErT130_ZL55qZUYUUtQG8is8Dc6xR7vmxy3RLMmuH7SUtY3xZlfyDC3yQsMpk-lDvCDJqxZCNuI8w9Jp-zLKvRlDpHnAiS_F_8xOsGbGbEYGN0HySv…",
       "display_url": null,
       "snippet": "“油耗标识”那样直观可信的参照引导节能消费;但从总量来看,2026年6月底数据‌显示,全国新能源汽车保有...",
       "source": "中国科协之声",
       "date": "2026年11月16日",
       "date_at": "2026-11-16",
-      "thumbnail": "https://t7.baidu.com/it/u=1704260872,2973145519&fm=217&app=137&size=re3,2&q=75&n=0&g=4n&f=JPEG&fmt=auto&maxorilen2heic=2000000?s=F813119C5E325E9000357CE7030030A0",
+      "thumbnail": "https://t7.baidu.com/it/u=1704260872,2973145519&fm=217&app=126&size=re3,2&q=75&n=0&g=3n&f=JPEG&fmt=auto&maxorilen2heic=2000000?s=F813119C5E325E9000357CE7030030A0",
       "tpl": "www_index"
     }
   ],
@@ -331,28 +331,28 @@ A real response from `GET /v1/baidu/search`, trimmed to the first items of each 
     {
       "position": 1,
       "type": "new_baikan_index",
-      "title": "热门车型推荐",
+      "title": "新能源汽车都有哪些类型",
       "url": null,
       "baidu_url": null,
-      "snippet": "‌新能源汽车热门车型包括星愿、元 UP、钛 7 等，市场渗透率已超 60%，更多车型详情可访问百度有驾查询。‌2026 年国内新能源汽车零售渗透率连续多月超过 60%，产销量连续 11 年保持全球第一，技术路线涵盖纯电、混动等多种类型 。"
+      "snippet": "新能源汽车是指采用非常规车用燃料作为动力来源，或使用常规燃料但采用新型车载动力装置，综合车辆动力控制和驱动方面先进技术，具有新技术、新结构的汽车。您可以访问百度有驾获取更详细的车型对比与报价信息。‌‌百度百科"
     },
     {
       "position": 3,
       "type": "car_conditional_selection",
       "title": "新能源汽车- 有驾",
       "url": "https://m.yoojia.com/car/0-0-0-0-0-0-0-0-3-0-0-0-0-0-7-0-0.html?from=ala&seriesIdList=1007806_1006762_1008171_1005769_1008586_1008584_1007538_1008433_1008241_1006962_1005964_1008102_1008468_5845_1008326_1007207_1005714_1…",
-      "baidu_url": "http://www.baidu.com/link?url=5y03TN63t56u7gr2d8NhnEHGg8sTTbzt8rbxXcPg5plrCmJsf_EhkM_gc7kq3IUaKQAPZ00E7hbgaObwIDClHrTGb6NipmX4oqfZvCV0HEsEvHMeOYvv3KssaEP94MWyQE-Tn7e5z4BDc7MG0BqzA16sM8TpRYncWFB2u38_tXMrUM2PGkQkH0p3J4rciX…",
+      "baidu_url": "http://www.baidu.com/link?url=llMzxZO4k-WEARqtZ16uwUJUzsoJ5b1YaQekXDy0A60flVk4lXvbsBdQOQ8s72J4ic_MfFzj6BqyeYRzDJvkDS2qTw20k0Ai2IBfyr9d9y_eGQ3OvO_x8e53c6zJrs1EEVfSl6mSDC4bFF8QRS2Y9kBNfsIBoc9aOmOsnAaCQ-2H4EINMA9cUD2e7cj90Q…",
       "snippet": "星愿"
     }
   ],
   "related_searches": [
     {
-      "query": "货拉拉新能源面包车",
-      "url": "https://www.baidu.com/s?wd=%E8%B4%A7%E6%8B%89%E6%8B%89%E6%96%B0%E8%83%BD%E6%BA%90%E9%9D%A2%E5%8C%85%E8%BD%A6&tn=baidu&rsf=101634504&rsp=0&f=1&rs_src=0&rsv_pq=e037488e0014e55f&rsv_t=9d4e7A9kYzzTx3qdeDYKUxHxili89RoFYMKXJXG…"
+      "query": "零跑4s店地址查询",
+      "url": "https://www.baidu.com/s?wd=%E9%9B%B6%E8%B7%914s%E5%BA%97%E5%9C%B0%E5%9D%80%E6%9F%A5%E8%AF%A2&tn=baidu&rsf=101634504&rsp=0&f=1&rs_src=0&rsv_pq=a408b319001343a5&rsv_t=5851iW612CwIXQJO6S2xrEGqPWVRPGo5zFi2gW7pXR9itPsn78j9Sqw…"
     },
     {
-      "query": "零跑4s店地址查询",
-      "url": "https://www.baidu.com/s?wd=%E9%9B%B6%E8%B7%914s%E5%BA%97%E5%9C%B0%E5%9D%80%E6%9F%A5%E8%AF%A2&tn=baidu&rsf=101634504&rsp=1&f=1&rs_src=0&rsv_pq=e037488e0014e55f&rsv_t=9d4e7A9kYzzTx3qdeDYKUxHxili89RoFYMKXJXG4ShGaIFY5Yw10ztQ…"
+      "query": "2万左右的新能源电动汽车",
+      "url": "https://www.baidu.com/s?wd=2%E4%B8%87%E5%B7%A6%E5%8F%B3%E7%9A%84%E6%96%B0%E8%83%BD%E6%BA%90%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6&tn=baidu&rsf=101634503&rsp=1&f=1&rs_src=0&rsv_pq=a408b319001343a5&rsv_t=5851iW612CwIXQJO6S2x…"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "query": "咖啡",
   "suggestions": [
     {
-      "query": "咖啡的功效与作用",
+      "query": "咖啡遇上香草",
       "type": "sug"
     },
     {
-      "query": "咖啡遇上香草",
+      "query": "咖啡的功效与作用",
       "type": "sug"
     },
     {
@@ -22,11 +22,7 @@
       "type": "sug"
     },
     {
-      "query": "咖啡品牌",
-      "type": "sug"
-    },
-    {
-      "query": "咖啡机",
+      "query": "咖啡品牌排行榜",
       "type": "sug"
     },
     {
@@ -34,11 +30,15 @@
       "type": "sug"
     },
     {
-      "query": "咖啡豆品牌排行榜",
+      "query": "咖啡机",
       "type": "sug"
     },
     {
       "query": "咖啡有哪些品牌",
+      "type": "sug"
+    },
+    {
+      "query": "咖啡品牌",
       "type": "sug"
     }
   ]
